@@ -1,0 +1,31 @@
+[
+  {
+    "Author": "Juan-Fu",
+    "Name": "装备收藏查询 · DresserCheck",
+    "InternalName": "DresserCheck",
+    "AssemblyVersion": "1.1.0.0",
+    "Punchline": "悬停看投影台、收藏柜和同模收藏。按装备名或 ID 查询当前角色的装备。",
+    "Description": "输入 /dressercheck 打开查询窗口。支持投影台、收藏柜、随身装备、同模和变体查询。首次使用请分别打开两个柜子，等候数据同步。按角色保留收藏记录。",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 15,
+    "Tags": [
+      "投影台",
+      "收藏柜",
+      "装备查询",
+      "同模",
+      "幻化"
+    ],
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "SupportsProfiles": true,
+    "AcceptsFeedback": false,
+    "RepoUrl": "https://github.com/Juan-Fu/DalamudPlugins",
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "LastUpdate": 1798288037,
+    "Changelog": "增加收藏柜、随身装备和同模查询。可通过 /dressercheck 打开查询窗口。",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/Juan-Fu/DalamudPlugins/main/DresserCheck-1.1.0.0.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Juan-Fu/DalamudPlugins/main/DresserCheck-1.1.0.0.zip"
+  }
+]
