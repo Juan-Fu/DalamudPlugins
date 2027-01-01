@@ -16,7 +16,7 @@ https://raw.githubusercontent.com/Juan-Fu/DalamudPlugins/main/pluginmaster.json
 
 | 插件 | 版本 | 用途 |
 | --- | --- | --- |
-| DresserCheck · 装备收藏查询 | 1.1.0.0 | 悬停查看投影台、收藏柜和同模收藏，按名称或 ID 查询装备。 |
+| DresserCheck · 装备收藏查询 | 1.2.0.0 | 悬停查看投影台、收藏柜和同模收藏，按名称或 ID 查询装备。 |
 | Portrait Studio · 肖像工作室 | 1.3.2.0 | 动作与表情试拍、头部与视线微调、背景配光、存档和 AI 联动。 |
 
 ## DresserCheck 使用说明
@@ -32,6 +32,12 @@ https://raw.githubusercontent.com/Juan-Fu/DalamudPlugins/main/pluginmaster.json
 | `/dressercheck 2965` | 按物品 ID 查询 |
 | `/dressercheck config` | 打开显示设置 |
 | `/dressercheck status` | 查看同步状态 |
+
+### 装备查询
+
+- 点击顶部的「投影台」「收藏柜」或「随身装备」可筛选位置，再次点击取消。也可按拥有状态和同模收藏筛选。
+- 直接滚动查看结果。点击整行可查看本件和同模装备，复制名称或 ID。返回列表会保留搜索词、筛选和滚动位置。
+- 在详情页勾选「包含变体」可查看其他款式。设置页可预览悬停提示。
 
 ### 查询范围
 
