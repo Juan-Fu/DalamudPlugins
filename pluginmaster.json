@@ -32,9 +32,9 @@
     "Author": "Juan-Fu",
     "Name": "肖像工作室 · Portrait Studio",
     "InternalName": "PortraitStudio",
-    "AssemblyVersion": "1.3.1.0",
-    "Punchline": "自动搭配动作、表情和光线，一轮看最多 12 张。也能固定构图只换表情。",
-    "Description": "打开游戏肖像编辑器，在右侧点「开始试拍」。单击缩略图看大图，双击套用。默认开启「自动表情」，按动作尝试已解锁的表情，并搭配背景、框饰和光线。关闭后普通试拍沿用当前表情。\n\n想单独挑表情，先套用喜欢的画面，再点「只换表情」。动作帧、镜头、布景和打光保持不变。「只换布景」也会保留当前表情。满意后请在游戏内手动保存。\n\n本地 AI 调整方法\n1. 勾选「AI 联动」，在「AI 提示词」选风格，可修改并保存自己的版本。\n2. 点「复制联动提示词」，粘贴给能看图并能读写本机文件的 AI 助手。保持编辑器打开，等候试拍后选片。\n3. 如果 AI 只能看图，用「仅复制正文」并附上相册图片，按建议手动调整。\n\n开启「自动表情」后，AI 可以从可用列表里按名称选择表情。联动需手动开启，最长 30 分钟。插件仅在本机交换文件，不调用模型或上传图片。联动提示词含本机路径。/portraitstudio 打开工作室，附加 presets 或 images 打开参数或图片目录，off 断开联动。",
+    "AssemblyVersion": "1.3.2.0",
+    "Punchline": "自动搭配动作、表情和光线，单独微调头部和眼睛角度。每轮最多 12 张。",
+    "Description": "打开游戏肖像编辑器，在右侧点「开始试拍」。单击缩略图看大图，双击套用。默认开启「自动表情」，按动作尝试已解锁的表情，并搭配背景、框饰和光线。关闭后普通试拍沿用当前表情。\n\n想单独挑表情，先套用喜欢的画面，再点「只换表情」。动作帧、镜头、布景和打光保持不变。「只换布景」也会保留当前表情。\n\n打开「视线」可分别调整头部和眼睛的水平、垂直角度，点「试拍角度」生成预览。灰色项受当前动作或表情限制。AI 联动可用「头部与视线 · 微调眼神」直接按角度试拍。满意后请在游戏内手动保存。\n\n普通模式会检查游戏相机范围、肖像校验和人物入镜情况。可用候选少于 12 张时不会补入不合格的画面。「允许特殊构图」只放宽工作室的筛选，游戏仍可能禁止保存。\n\n本地 AI 调整方法\n1. 勾选「AI 联动」，在「AI 提示词」选风格，可修改并保存自己的版本。\n2. 点「复制联动提示词」，粘贴给能看图并能读写本机文件的 AI 助手。保持编辑器打开，等候试拍后选片。\n3. 如果 AI 只能看图，用「仅复制正文」并附上相册图片，按建议手动调整。\n\n开启「自动表情」后，AI 可以从可用列表里按名称选择表情。联动需手动开启，最长 30 分钟。插件仅在本机交换文件，不调用模型或上传图片。联动提示词含本机路径。/portraitstudio 打开工作室，附加 presets 或 images 打开参数或图片目录，off 断开联动。",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
     "Tags": [
@@ -44,7 +44,8 @@
       "构图",
       "灯光",
       "AI",
-      "表情"
+      "表情",
+      "视线"
     ],
     "LoadRequiredState": 0,
     "LoadSync": false,
@@ -54,9 +55,9 @@
     "RepoUrl": "https://github.com/Juan-Fu/DalamudPlugins",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": 1798744270,
-    "Changelog": "新增默认开启的「自动表情」和独立的「只换表情」试拍，可固定动作帧和构图挑选最多 12 种表情。选片和相册显示表情名称，AI 联动可指定已解锁的表情。",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/Juan-Fu/DalamudPlugins/main/PortraitStudio-1.3.1.0.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Juan-Fu/DalamudPlugins/main/PortraitStudio-1.3.1.0.zip"
+    "LastUpdate": 1798746376,
+    "Changelog": "新增「视线」页和 AI 头部与视线提示词。可分别微调头部、眼睛的水平和垂直角度。普通模式按国服相机数据和原生控件检查参数，并过滤空背景和严重出框的候选。",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/Juan-Fu/DalamudPlugins/main/PortraitStudio-1.3.2.0.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Juan-Fu/DalamudPlugins/main/PortraitStudio-1.3.2.0.zip"
   }
 ]
