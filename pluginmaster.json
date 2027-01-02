@@ -3,9 +3,9 @@
     "Author": "Juan-Fu",
     "Name": "装备收藏查询 · DresserCheck",
     "InternalName": "DresserCheck",
-    "AssemblyVersion": "1.3.1.0",
-    "Punchline": "悬停查看收藏和存放位置。可查投影台、收藏柜、随身装备、雇员背包和陆行鸟鞍囊。",
-    "Description": "输入 /dressercheck 按装备名、物品 ID 或存放位置查询。点击装备可查具体雇员、普通或额外鞍囊及同模收藏。雇员背包和鞍囊的装备计入已拥有，收藏只计投影台和收藏柜。\n\n首次使用请分别打开投影台、收藏柜、各雇员背包和陆行鸟鞍囊，等物品加载后各停留约 3 秒。* 表示缓存，重新打开对应窗口可更新。按角色保存在本机，只读查询。\n\n升级后若旧记录为空，请依次打开雇员背包并等物品显示。输入 /dressercheck status 可查看每名雇员的装备种数和同步时间。",
+    "AssemblyVersion": "1.4.0.0",
+    "Punchline": "悬停查收藏与存放位置，按副本、职业和商城套装找缺件。输入 /dc 打开，/dcd 查看当前副本。",
+    "Description": "输入 /dc 按名称或 ID 查装备和同模，/dc sets 查看未集齐的套装，/dcd 查看当前副本。右键复制装备名，也可整套复制缺件。物品窗口旁的衣架可在设置中关闭。短指令被占用时请用 /dressercheck、/dressercheck sets 或 /dressercheck duty。\n\n套装按本件是否已拥有统计。身上、兵装库、背包、投影台、收藏柜、雇员背包和陆行鸟鞍囊均计入。同模不代替本件，待确认不算缺件。副本和套装使用本地索引，覆盖范围有限。\n\n首次使用请分别打开投影台、收藏柜、各雇员背包和鞍囊，物品加载后各停留约 3 秒。* 表示缓存，重新打开对应窗口可刷新。/dressercheck status 查看同步状态。仅在本机记录，按角色保存。",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
     "Tags": [
@@ -15,7 +15,9 @@
       "同模",
       "幻化",
       "雇员",
-      "陆行鸟鞍囊"
+      "陆行鸟鞍囊",
+      "套装",
+      "副本"
     ],
     "LoadRequiredState": 0,
     "LoadSync": false,
@@ -25,10 +27,10 @@
     "RepoUrl": "https://github.com/Juan-Fu/DalamudPlugins",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": 1798885568,
-    "Changelog": "修正切换雇员时可能读到空背包或上一个雇员物品的问题。旧版记录为 0 种的雇员会重新核对，请依次打开各雇员背包，等物品显示后停留 3–5 秒。输入 /dressercheck status 可按雇员查看同步情况。",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/Juan-Fu/DalamudPlugins/main/DresserCheck-1.3.1.0.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Juan-Fu/DalamudPlugins/main/DresserCheck-1.3.1.0.zip"
+    "LastUpdate": 1798913307,
+    "Changelog": "新增套装进度与当前副本页。统一按所有已同步位置的持有情况统计，支持复制单件、整套及筛选结果的缺件名称。新增 /dc、/dcd 和可关闭的衣架快捷入口。",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/Juan-Fu/DalamudPlugins/main/DresserCheck-1.4.0.0.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Juan-Fu/DalamudPlugins/main/DresserCheck-1.4.0.0.zip"
   },
   {
     "Author": "Juan-Fu",
@@ -64,5 +66,35 @@
     "Changelog": "新增种族、职业、通用动作与文件夹组合筛选。对照试拍支持全段选帧、逐帧细调、环绕转角、头部朝向和可选的本地眼位对齐。读取存档或套用选片后自动核对定格帧、镜头和头眼状态。",
     "DownloadLinkInstall": "https://raw.githubusercontent.com/Juan-Fu/DalamudPlugins/main/PortraitStudio-1.10.0.0.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/Juan-Fu/DalamudPlugins/main/PortraitStudio-1.10.0.0.zip"
+  },
+  {
+    "Author": "Juan-Fu",
+    "Name": "路过一下 · NearbyActions",
+    "InternalName": "NearbyActions",
+    "AssemblyVersion": "1.0.0.0",
+    "Punchline": "平等地对每一个路过的人扇巴掌。按距离和名单，对进入范围的玩家执行自定义指令。",
+    "Description": "平等地对每一个路过的人扇巴掌\n\n输入 /nearby 选择距离、黑白名单和一条斜杠指令。预填 /slap motion，仅做动作。可换成 /wave motion 或卫月指令，也可使用 {name}、{world}、{full} 和 <t>。黑名单优先，白名单模式下空名单不匹配任何人。\n\n默认停用。先点「只预览」检查命中记录，再停止并点「开始执行」。启用时范围内已有的玩家默认不触发。每人每次进入只处理一次，离开缓冲区且冷却结束后再次进入才会触发。排队期间离开会跳过。关窗后仍运行，随时用 /nearby stop 停止。登出或重新加载后需手动启用。",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 15,
+    "Tags": [
+      "附近玩家",
+      "距离",
+      "自定义指令",
+      "黑名单",
+      "白名单",
+      "情感动作"
+    ],
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "SupportsProfiles": true,
+    "AcceptsFeedback": false,
+    "RepoUrl": "https://github.com/Juan-Fu/DalamudPlugins",
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "LastUpdate": 1798913307,
+    "Changelog": "首次发布。用 /nearby 按半径、名单和冷却设置自定义指令。默认停用，可先只预览。输入 /nearby stop 停止。",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/Juan-Fu/DalamudPlugins/main/NearbyActions-1.0.0.0.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Juan-Fu/DalamudPlugins/main/NearbyActions-1.0.0.0.zip"
   }
 ]
