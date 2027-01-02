@@ -3,9 +3,9 @@
     "Author": "Juan-Fu",
     "Name": "装备收藏查询 · DresserCheck",
     "InternalName": "DresserCheck",
-    "AssemblyVersion": "1.3.0.0",
+    "AssemblyVersion": "1.3.1.0",
     "Punchline": "悬停查看收藏和存放位置。可查投影台、收藏柜、随身装备、雇员背包和陆行鸟鞍囊。",
-    "Description": "输入 /dressercheck 按装备名、物品 ID 或存放位置查询。点击装备可查具体雇员、普通或额外鞍囊及同模收藏。雇员背包和鞍囊的装备计入已拥有，收藏只计投影台和收藏柜。\n\n首次使用请分别打开投影台、收藏柜、各雇员背包和陆行鸟鞍囊，等物品加载后各停留约 3 秒。* 表示缓存，重新打开对应窗口可更新。按角色保存在本机，只读查询。",
+    "Description": "输入 /dressercheck 按装备名、物品 ID 或存放位置查询。点击装备可查具体雇员、普通或额外鞍囊及同模收藏。雇员背包和鞍囊的装备计入已拥有，收藏只计投影台和收藏柜。\n\n首次使用请分别打开投影台、收藏柜、各雇员背包和陆行鸟鞍囊，等物品加载后各停留约 3 秒。* 表示缓存，重新打开对应窗口可更新。按角色保存在本机，只读查询。\n\n升级后若旧记录为空，请依次打开雇员背包并等物品显示。输入 /dressercheck status 可查看每名雇员的装备种数和同步时间。",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
     "Tags": [
@@ -25,18 +25,18 @@
     "RepoUrl": "https://github.com/Juan-Fu/DalamudPlugins",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": 1798881291,
-    "Changelog": "新增雇员背包、普通和额外陆行鸟鞍囊。可按位置筛选、悬停查看提示，点开详情核对具体雇员和鞍囊。存入背包计入已拥有，收藏仍只计投影台和收藏柜。首次请依次打开各背包约 3 秒，* 表示缓存。",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/Juan-Fu/DalamudPlugins/main/DresserCheck-1.3.0.0.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Juan-Fu/DalamudPlugins/main/DresserCheck-1.3.0.0.zip"
+    "LastUpdate": 1798885568,
+    "Changelog": "修正切换雇员时可能读到空背包或上一个雇员物品的问题。旧版记录为 0 种的雇员会重新核对，请依次打开各雇员背包，等物品显示后停留 3–5 秒。输入 /dressercheck status 可按雇员查看同步情况。",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/Juan-Fu/DalamudPlugins/main/DresserCheck-1.3.1.0.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Juan-Fu/DalamudPlugins/main/DresserCheck-1.3.1.0.zip"
   },
   {
     "Author": "Juan-Fu",
     "Name": "肖像工作室 · Portrait Studio",
     "InternalName": "PortraitStudio",
-    "AssemblyVersion": "1.7.0.0",
-    "Punchline": "本地存档支持多级文件夹、分类筛选与搜索。按姿势库、构图和个人偏好选片。",
-    "Description": "在「参数存档」选择分类或搜索名称。点「新建分类」可创建多级目录，例如「骑士/光武」。也可在 Presets 文件夹内整理 portrait-*.json，再回工作室点「刷新」。旧存档仍可直接读取。分类之间可以同名，覆盖或删除前请核对完整路径。「参考存档」会从各分类轮流取样。\n\n打开游戏肖像编辑器，在右侧「选片」选择自动搭配或 10 种构图，点「开始试拍」。根据眼位、景别、手势、光影与遮挡选出最多 12 张。单击缩略图看大图，双击套用。默认开启「自动表情」，按动作尝试已解锁的表情，并搭配背景、框饰和光线。关闭后普通试拍沿用当前表情。\n\n在「选片」展开「姿势库」，有候选时先点「拍摄选项」。用「快速读取全部动作」扫描每个已解锁动作的代表帧，或直接「一键逐帧补全」。时长未知的动作只采代表帧。请保持编辑器打开，采集可暂停续读。同体型的通用动作跨职业共享。换职业后点「只补本职业」，仅补采准备战斗、拔出武器等职业相关动作。兼容旧工作室及 PortraitProbe 数据。普通试拍不采集新骨骼。\n\n切换候选，标记「喜欢」「最爱」或「不喜欢」，点「记住偏好」。之后自动选片时使用本机偏好，未标记的图片不参与。可关闭「偏好排序」或在姿势库内重置。\n\n「参考存档」默认开启，优先参考本机参数存档中的动作帧与镜头。随时可以关闭。普通模式按需补拍，想多试几帧可打开「精细选帧」。本地相册提供带编号的 contact.png，方便自己或 AI 快速浏览。\n\n想单独挑表情，先套用喜欢的画面，再点「只换表情」。动作帧、镜头、布景和打光保持不变。「只换布景」也会保留当前表情。\n\n打开「视线」可分别调整头部和眼睛的水平、垂直角度，点「试拍角度」生成预览。灰色项受当前动作或表情限制。AI 联动可用「头部与视线 · 微调眼神」直接按角度试拍。满意后请在游戏内手动保存。\n\n普通模式会检查游戏相机范围、肖像校验和人物入镜情况。可用候选少于 12 张时不会补入不合格的画面。「允许特殊构图」只放宽工作室的筛选，游戏仍可能禁止保存。\n\n本地 AI 调整方法\n1. 勾选「AI 联动」，在「AI 提示词」选风格，可修改并保存自己的版本。\n2. 点「复制联动提示词」，粘贴给能看图并能读写本机文件的 AI 助手。保持编辑器打开，等候试拍后选片。\n3. 如果 AI 只能看图，用「仅复制正文」并附上相册图片，按建议手动调整。\n\n开启「自动表情」后，AI 可以从可用列表里按名称选择表情。联动需手动开启，最长 30 分钟。插件仅在本机交换文件，不调用模型或上传图片。联动提示词含本机路径。/portraitstudio 打开工作室，附加 presets 或 images 打开参数或图片目录，off 断开联动。",
+    "AssemblyVersion": "1.8.0.0",
+    "Punchline": "存档可一键打开 B 站原视频，预览前提示未解锁素材和动作职业限制。",
+    "Description": "在「参数存档」选中临摹存档，点「打开 B 站原视频」，默认浏览器会打开对应分 P 和时间点。识别文件名末尾的 BV 号和 P2-0020 这类标记。也可复制链接。仅点击时打开网页。\n\n编辑器就绪后，工作室会检查背景、装饰框、装饰物、动作和表情。当前角色无法使用的项目会一起列出，未通过时保留当前预览。\n\n在「参数存档」选择分类或搜索名称。点「新建分类」可创建多级目录，例如「骑士/光武」。也可在 Presets 文件夹内整理 portrait-*.json，再回工作室点「刷新」。旧存档仍可直接读取。分类之间可以同名，覆盖或删除前请核对完整路径。「参考存档」会从各分类轮流取样。\n\n打开游戏肖像编辑器，在右侧「选片」选择自动搭配或 10 种构图，点「开始试拍」。根据眼位、景别、手势、光影与遮挡选出最多 12 张。单击缩略图看大图，双击套用。默认开启「自动表情」，按动作尝试已解锁的表情，并搭配背景、框饰和光线。关闭后普通试拍沿用当前表情。\n\n在「选片」展开「姿势库」，有候选时先点「拍摄选项」。用「快速读取全部动作」扫描每个已解锁动作的代表帧，或直接「一键逐帧补全」。时长未知的动作只采代表帧。请保持编辑器打开，采集可暂停续读。同体型的通用动作跨职业共享。换职业后点「只补本职业」，仅补采准备战斗、拔出武器等职业相关动作。兼容旧工作室及 PortraitProbe 数据。普通试拍不采集新骨骼。\n\n切换候选，标记「喜欢」「最爱」或「不喜欢」，点「记住偏好」。之后自动选片时使用本机偏好，未标记的图片不参与。可关闭「偏好排序」或在姿势库内重置。\n\n「参考存档」默认开启，优先参考本机参数存档中的动作帧与镜头。随时可以关闭。普通模式按需补拍，想多试几帧可打开「精细选帧」。本地相册提供带编号的 contact.png，方便自己或 AI 快速浏览。\n\n想单独挑表情，先套用喜欢的画面，再点「只换表情」。动作帧、镜头、布景和打光保持不变。「只换布景」也会保留当前表情。\n\n打开「视线」可分别调整头部和眼睛的水平、垂直角度，点「试拍角度」生成预览。灰色项受当前动作或表情限制。AI 联动可用「头部与视线 · 微调眼神」直接按角度试拍。满意后请在游戏内手动保存。\n\n普通模式会检查游戏相机范围、肖像校验和人物入镜情况。可用候选少于 12 张时不会补入不合格的画面。「允许特殊构图」只放宽工作室的筛选，游戏仍可能禁止保存。\n\n本地 AI 调整方法\n1. 勾选「AI 联动」，在「AI 提示词」选风格，可修改并保存自己的版本。\n2. 点「复制联动提示词」，粘贴给能看图并能读写本机文件的 AI 助手。保持编辑器打开，等候试拍后选片。\n3. 如果 AI 只能看图，用「仅复制正文」并附上相册图片，按建议手动调整。\n\n开启「自动表情」后，AI 可以从可用列表里按名称选择表情。联动需手动开启，最长 30 分钟。插件仅在本机交换文件，不调用模型或上传图片。联动提示词含本机路径。/portraitstudio 打开工作室，附加 presets 或 images 打开参数或图片目录，off 断开联动。",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
     "Tags": [
@@ -60,9 +60,9 @@
     "RepoUrl": "https://github.com/Juan-Fu/DalamudPlugins",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": 1798881291,
-    "Changelog": "参数存档支持多级分类、按路径或名称搜索，选择上级分类会包含下级存档。可在工作室内创建分类，也可用 /portraitstudio presets 打开目录整理文件后点刷新。不同分类可用同名存档，参考存档会跨分类取样。",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/Juan-Fu/DalamudPlugins/main/PortraitStudio-1.7.0.0.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Juan-Fu/DalamudPlugins/main/PortraitStudio-1.7.0.0.zip"
+    "LastUpdate": 1798885568,
+    "Changelog": "在「参数存档」中一键用默认浏览器打开 B 站原视频，定位到分 P 和时间点。选中存档时检查背景、装饰框、装饰物、动作和表情，提示未解锁项目和动作职业限制，无法使用时保留原预览。",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/Juan-Fu/DalamudPlugins/main/PortraitStudio-1.8.0.0.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Juan-Fu/DalamudPlugins/main/PortraitStudio-1.8.0.0.zip"
   }
 ]
